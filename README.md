@@ -1,5 +1,3 @@
-# wuthering-waves-exploration-companion
-🌊 Wuthering Waves Hack 2026 - Mason cheat menu for Steam PC with Aimbot, visible-only targeting, adjustable FOV, and ESP for resources, chests, entities, and dungeon entrances. Includes boxes, snaplines, distance labels, overlay refresh controls, movement speed, reduced gravity, and skill toughness settings.
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=700&size=46&pause=700&color=76DCD4&center=true&vCenter=true&width=1100&height=120&lines=WUTHERING+WAVES+HACK+2026;AIMBOT+%7C+CHEST+ESP+%7C+RESOURCE+ESP;DUNGEON+MARKERS+%7C+MOVEMENT+CONTROLS" alt="Wuthering Waves Hack 2026 with Aimbot, Chest ESP, Resource ESP, and dungeon markers" />
@@ -13,8 +11,9 @@
 </div>
 
 # 🌊 Wuthering Waves Hack 2026
-
+<img width="960" height="520" alt="image" src="https://github.com/user-attachments/assets/f1bca516-ff95-40f6-a633-d0856fca037a" />
 **Mason for Wuthering Waves brings together Aimbot, chest and resource ESP, dungeon entrance markers, and movement controls.**
+<img width="960" height="520" alt="image" src="https://github.com/user-attachments/assets/276e5a9b-35d8-4b48-8219-4fd26346a3e5" />
 
 Set up the overlay around what you're doing. For a gathering route, enable resources and chests with distance labels. When looking for a dungeon entrance, turn on dungeon markers. Inside the dungeon, switch to entity boxes and shorten the ESP range to keep the overlay readable.
 
